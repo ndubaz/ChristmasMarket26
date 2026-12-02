@@ -257,7 +257,7 @@
    "cave"
   ],
   "crowds": "Weekdays are much quieter; parade Saturdays are packed, so arrive early or pick a Wednesday parade. No parade 5 or 26 Dec.",
-  "verifiedOn": "2026-11-25"
+  "verifiedOn": "2026-12-02"
  },
  {
   "sizeEst": 0.55,
@@ -350,7 +350,7 @@
    "foodie"
   ],
   "crowds": "Weekday daytime is easiest; Friday/Saturday evenings and the 26 Dec are the busiest.",
-  "verifiedOn": "2026-11-25"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Dickens Festijn",
@@ -660,6 +660,38 @@
     "note": "Concerts/DJ to 23:30"
    },
    {
+    "date": "2026-12-11",
+    "time": "18:00",
+    "title": "RTBF Tipik night",
+    "type": "latenight",
+    "ticket": "free",
+    "note": "Place Cathédrale, to 22:00"
+   },
+   {
+    "date": "2026-12-12",
+    "time": "20:00",
+    "title": "\"C'est Belge quoi !\" night",
+    "type": "latenight",
+    "ticket": "free",
+    "note": "Place Cathédrale, to 23:00"
+   },
+   {
+    "date": "2026-12-13",
+    "time": "18:00",
+    "title": "Mélodie d'hiver",
+    "type": "concert",
+    "ticket": "free",
+    "note": "Place Cathédrale, to 20:00"
+   },
+   {
+    "date": "2026-12-16",
+    "time": "18:00",
+    "title": "Student night (Nocturne des étudiants)",
+    "type": "latenight",
+    "ticket": "free",
+    "note": "Place Cathédrale, to 20:00"
+   },
+   {
     "date": "2026-12-17",
     "time": "19:00",
     "title": "Jeudredi night on the Dalle",
@@ -668,12 +700,28 @@
     "note": "Concerts/DJ to 23:30"
    },
    {
+    "date": "2026-12-19",
+    "time": "14:00",
+    "title": "Father Christmas out in town",
+    "type": "other",
+    "ticket": "free",
+    "note": "14:00-17:00, Place Cathédrale and Vînave d'Île"
+   },
+   {
     "date": "2026-12-20",
     "time": "13:00",
-    "title": "Father Christmas parade",
-    "type": "parade",
+    "title": "Father Christmas strolls the village",
+    "type": "other",
     "ticket": "free",
-    "note": "Place Cathédrale & Vînave d'Île"
+    "note": "13:00-15:00, Place Cathédrale and Vînave d'Île"
+   },
+   {
+    "date": "2026-12-20",
+    "time": "18:00",
+    "title": "Candlelight Christmas acoustic concert (Noël aux chandelles)",
+    "type": "concert",
+    "ticket": "free",
+    "note": "Place Cathédrale, to 20:00"
    },
    {
     "date": "2026-12-30",
@@ -705,7 +753,7 @@
    "foodie"
   ],
   "crowds": "Friday/Saturday evenings are packed; weekday afternoons are easiest.",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "dateNote": "Dates checked against the official programme on 4 Nov."
  },
  {
@@ -1124,7 +1172,7 @@
    "kids"
   ],
   "crowds": "Weekends and Friday nights are busy; weekday afternoons have short queues.",
-  "verifiedOn": "2026-11-25"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Leuven Christmas market",
@@ -1142,7 +1190,7 @@
   "repBasis": "Compact, local-feeling market by the University Library with fire baskets.",
   "tip": "Park under Ladeuzeplein. Shopping Sundays on 6, 13 and 20 Dec.",
   "confidence": "confirmed",
-  "source": "https://visitleuven.be/en/christmas-market",
+  "source": "https://wintertijdleuven.be/en/kerstmarkt",
   "closed": [],
   "closedNote": "",
   "entry": "Free",
@@ -1153,10 +1201,10 @@
   "detail": true,
   "hoursWeek": {
    "mon": "12:00-22:00",
-   "tue": "12:00-23:00",
+   "tue": "12:00-22:00",
    "wed": "12:00-23:00",
    "thu": "12:00-23:00",
-   "fri": "12:00-23:00",
+   "fri": "11:00-23:00",
    "sat": "12:00-23:00",
    "sun": "12:00-22:00"
   },
@@ -1187,7 +1235,13 @@
    "kids"
   ],
   "crowds": "Student-heavy on weekday evenings; weekend afternoons busiest.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02",
+  "hoursExceptions": [
+   {
+    "date": "2026-12-20",
+    "hours": "12:00-21:00"
+   }
+  ]
  },
  {
   "sizeEst": 0.3,
@@ -1436,7 +1490,7 @@
    "kids"
   ],
   "crowds": "Weekend afternoons get very crowded in the narrow lanes; go at dusk on a weekday after 21 Dec.",
-  "verifiedOn": "2026-11-04",
+  "verifiedOn": "2026-12-02",
   "dateNote": "Dates confirmed in the 4 Nov check."
  },
  {
@@ -1559,7 +1613,7 @@
    "crafts"
   ],
   "crowds": "Saturdays and the 12 Dec long night are packed, coach groups heavy on weekends; weekday afternoons are calmest.",
-  "verifiedOn": "2026-11-25"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Weihnachtsmarkt am Kölner Dom",
@@ -1702,7 +1756,7 @@
    "kids"
   ],
   "crowds": "Saturdays and evenings are extremely crowded; weekday 11:00-14:00 best.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Heinzels Wintermärchen",
@@ -1925,7 +1979,7 @@
    "foodie"
   ],
   "crowds": "Weekday early afternoons are relaxed; Fri/Sat evenings and Advent Sundays are packed.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Hafen-Weihnachtsmarkt",
@@ -2124,7 +2178,7 @@
    "accessible"
   ],
   "crowds": "Fri/Sat evenings and after-work very busy (Glühwein stands open to 23:00); late mornings quiet.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Düsseldorfer Weihnachtsmarkt",
@@ -2452,7 +2506,7 @@
    "foodie"
   ],
   "crowds": "Weekends sell out and car parks queue; weekday 15:00 opening is best; 22 Dec fireworks is the year's busiest night.",
-  "verifiedOn": "2026-11-25"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Bonner Weihnachtsmarkt",
@@ -4475,7 +4529,7 @@
    "crafts"
   ],
   "crowds": "Sunday afternoon is busiest; Friday afternoon is easiest.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Noël au Château de Farnières",
@@ -5904,7 +5958,7 @@
    "2026-12-13"
   ],
   "closedNote": "",
-  "hours": "Sat-Sun 12-18 (2025)",
+  "hours": "Sat-Sun 12-18",
   "stalls": null,
   "visitors": null,
   "visitorsYear": null,
@@ -5913,9 +5967,11 @@
   "repBasis": "Artists' Christmas market in a picture-book medieval Twente hill town, plus local midwinter-horn traditions.",
   "entry": "Free",
   "tip": "Stay until 17:00 Saturday for the bookable midwinter-horn evening walk (12 and 19 Dec 2026, €5) from Visit Ootmarsum-Dinkelland.",
-  "confidence": "projected",
-  "source": "https://go-kids.nl/twente/agenda/kerst-and-kunst-ootmarsum",
-  "id": "ootmarsum"
+  "confidence": "confirmed",
+  "source": "https://www.kerstenkunst.nl/",
+  "id": "ootmarsum",
+  "verifiedOn": "2026-12-02",
+  "dateNote": "Dates confirmed on 2 Dec"
  },
  {
   "name": "Christmas Fair Kasteeltuinen Arcen",
@@ -6039,7 +6095,7 @@
    "accessible"
   ],
   "crowds": "Arrive at 11:00; early-to-mid afternoon is the crush.",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "dateNote": "Dates confirmed in the 4 Nov check."
  },
  {
@@ -6145,7 +6201,7 @@
    "waterside",
    "kids"
   ],
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Christmas by Candlelight Heusden",
@@ -6197,7 +6253,7 @@
    "kids"
   ],
   "crowds": "Atmosphere peaks after dark (from ~17:00); come earlier for space.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Dickensfestijn Drunen",
@@ -6395,7 +6451,7 @@
    "2026-12-20"
   ],
   "closedNote": "",
-  "hours": "About 12-17 (2025)",
+  "hours": "Thu-Sat 12-21, Sun 13-21 (Sun 20 Dec 13-18)",
   "stalls": null,
   "visitors": null,
   "visitorsYear": null,
@@ -6404,9 +6460,11 @@
   "repBasis": "Nostalgic canal-side market on the Hooglandse Kerkgracht with a floating ice rink on the Nieuwe Rijn; smaller than in earlier years.",
   "entry": "Free (rides paid)",
   "tip": "Pair with the floating ice rink and a canal walk; the wider Winter Wonder Weken run 5 Dec to 3 Jan.",
-  "confidence": "projected",
-  "source": "https://www.hartvannederland.nl/entertainment/evenementen/artikelen/beleef-kerst-in-volle-glorie-de-grootste-markten-van-nederland-op-een-rij",
-  "id": "leiden"
+  "confidence": "confirmed",
+  "source": "https://www.visitleiden.nl/en/what-to-do/winterwonderweken",
+  "id": "leiden",
+  "verifiedOn": "2026-12-02",
+  "dateNote": "Dates confirmed on 2 Dec"
  },
  {
   "name": "Green Christmas Market Trompenburg",
@@ -6662,7 +6720,7 @@
   "confidence": "projected",
   "source": "https://www.staatsbosbeheer.nl/kasteel-groeneveld/activiteiten",
   "id": "groeneveld-castle",
-  "verifiedOn": "2026-11-18",
+  "verifiedOn": "2026-12-02",
   "dateNote": "Dates corrected on 18 Nov (owner Staatsbosbeheer lists a winter fair 4-6 Dec; year not printed)"
  },
  {
@@ -7146,9 +7204,11 @@
   "repBasis": "Walled Hanseatic town set back to around 1900, with residents in period costume, market stalls, fire baskets and a steam train.",
   "entry": "Free",
   "tip": "Come after dark when the fortified streets are lit by fire baskets.",
-  "confidence": "projected",
-  "source": "https://bezoek-elburg.nl/en/winter-in-elburg",
-  "id": "elburg"
+  "confidence": "confirmed",
+  "source": "https://www.winterindevesting.nl/",
+  "id": "elburg",
+  "verifiedOn": "2026-12-02",
+  "dateNote": "Dates confirmed on 2 Dec"
  },
  {
   "name": "Winterfestijn Hattem",
@@ -7246,7 +7306,7 @@
    "2026-12-13"
   ],
   "closedNote": "",
-  "hours": "check organizer",
+  "hours": "12:00-17:00",
   "stalls": null,
   "visitors": null,
   "visitorsYear": null,
@@ -7255,8 +7315,8 @@
   "repBasis": "Small Dickens-themed festival with a Christmas market and Sunday shopping.",
   "entry": "Free",
   "tip": "Small; worth it only combined with Arnhem's 13 December market.",
-  "confidence": "projected",
-  "source": "https://go-kids.nl/arnhem-betuwe-vallei/blog/kerstmarkten-en-winterfairs-in-arnhem-de-betuwe-en-de-gelderse-vallei",
+  "confidence": "confirmed",
+  "source": "https://zoek.officielebekendmakingen.nl/gmb-2026-57827.html",
   "id": "tiel-dickens",
   "detail": true,
   "hoursExceptions": [
@@ -7277,7 +7337,8 @@
    "kids"
   ],
   "crowds": "Mostly outdoors and busiest mid-afternoon.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02",
+  "dateNote": "Dates confirmed on 2 Dec"
  },
  {
   "name": "Dickens Fair Bennekom",
@@ -7575,9 +7636,11 @@
   "repBasis": "About 100 stalls on the squares and bastions of a fully lit 17th-century star fortress.",
   "entry": "€4.50 online / €5 at box office",
   "tip": "Buy online and come on a Saturday to stay for the lit fortress after dark.",
-  "confidence": "projected",
-  "source": "https://www.27vakantiedagen.nl/kerstmarkten-nederland/",
-  "id": "bourtange-fortress"
+  "confidence": "confirmed",
+  "source": "https://www.bourtange.nl/events/kerstmarkt/",
+  "id": "bourtange-fortress",
+  "verifiedOn": "2026-12-02",
+  "dateNote": "Dates confirmed on 2 Dec"
  },
  {
   "name": "Kerstfair Dokkum in Dickensstijl",
@@ -9523,7 +9586,7 @@
    "covered"
   ],
   "crowds": "Saturday afternoon busiest; Sunday morning quieter.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Kupferstädter Weihnachtstage",
@@ -11053,7 +11116,7 @@
    "crafts"
   ],
   "crowds": "Saturday evenings busiest; Friday 17:00 opening or Sunday late afternoon quieter.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Romantischer Weihnachtsmarkt im Freilichtmuseum Dorenburg",
@@ -11255,7 +11318,7 @@
    "covered"
   ],
   "crowds": "Weekday afternoons are calm; Sundays draw pilgrims and coach groups.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-02"
  },
  {
   "name": "Klever Weihnachtsmarkt",
@@ -11538,7 +11601,7 @@
   "closed": [
    "2026-11-22"
   ],
-  "closedNote": "Totensonntag 22 Nov: status not yet published (NRW markets usually close or open only in the evening)",
+  "closedNote": "Closed 22 Nov (Totensonntag).",
   "hours": "Daily (times TBA)",
   "stalls": null,
   "visitors": null,
@@ -11623,7 +11686,7 @@
    "accessible"
   ],
   "crowds": "Fri/Sat evenings and 12-13 Dec busiest; weekday afternoons quiet.",
-  "verifiedOn": "2026-11-04",
+  "verifiedOn": "2026-12-02",
   "dateNote": "Dates confirmed in the 4 Nov check."
  },
  {

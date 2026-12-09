@@ -257,7 +257,7 @@
    "cave"
   ],
   "crowds": "Weekdays are much quieter; parade Saturdays are packed, so arrive early or pick a Wednesday parade. No parade 5 or 26 Dec.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "sizeEst": 0.55,
@@ -350,7 +350,7 @@
    "foodie"
   ],
   "crowds": "Weekday daytime is easiest; Friday/Saturday evenings and the 26 Dec are the busiest.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Dickens Festijn",
@@ -724,6 +724,22 @@
     "note": "Place Cathédrale, to 20:00"
    },
    {
+    "date": "2026-12-23",
+    "time": "13:00",
+    "title": "Father Christmas strolls the village",
+    "type": "other",
+    "ticket": "free",
+    "note": "13:00-15:00"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "13:00",
+    "title": "Kids' Christmas party on the ice (Grande Kidiboom)",
+    "type": "other",
+    "ticket": "free",
+    "note": "13:00-17:30"
+   },
+   {
     "date": "2026-12-30",
     "time": "18:00",
     "title": "Closing night of the village (DJ)",
@@ -753,7 +769,7 @@
    "foodie"
   ],
   "crowds": "Friday/Saturday evenings are packed; weekday afternoons are easiest.",
-  "verifiedOn": "2026-12-02",
+  "verifiedOn": "2026-12-09",
   "dateNote": "Dates checked against the official programme on 4 Nov."
  },
  {
@@ -1235,7 +1251,7 @@
    "kids"
   ],
   "crowds": "Student-heavy on weekday evenings; weekend afternoons busiest.",
-  "verifiedOn": "2026-12-02",
+  "verifiedOn": "2026-12-09",
   "hoursExceptions": [
    {
     "date": "2026-12-20",
@@ -1394,7 +1410,7 @@
    "kids"
   ],
   "crowds": "Saturday evenings are crowded; weekday late afternoons are pleasant.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-09"
  },
  {
   "sizeEst": 0.2,
@@ -1490,7 +1506,7 @@
    "kids"
   ],
   "crowds": "Weekend afternoons get very crowded in the narrow lanes; go at dusk on a weekday after 21 Dec.",
-  "verifiedOn": "2026-12-02",
+  "verifiedOn": "2026-12-09",
   "dateNote": "Dates confirmed in the 4 Nov check."
  },
  {
@@ -1613,7 +1629,7 @@
    "crafts"
   ],
   "crowds": "Saturdays and the 12 Dec long night are packed, coach groups heavy on weekends; weekday afternoons are calmest.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Weihnachtsmarkt am Kölner Dom",
@@ -1731,6 +1747,22 @@
     "note": null
    },
    {
+    "date": "2026-12-13",
+    "time": "16:30",
+    "title": "'Loss mer singe' sing-along",
+    "type": "concert",
+    "ticket": "free",
+    "note": null
+   },
+   {
+    "date": "2026-12-15",
+    "time": "19:30",
+    "title": "Carol sing-along with Stefan Knittler and Die Erben",
+    "type": "concert",
+    "ticket": "free",
+    "note": null
+   },
+   {
     "date": "2026-12-16",
     "time": "19:30",
     "title": "'Loss mer singe' sing-along",
@@ -1756,7 +1788,7 @@
    "kids"
   ],
   "crowds": "Saturdays and evenings are extremely crowded; weekday 11:00-14:00 best.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Heinzels Wintermärchen",
@@ -1935,6 +1967,14 @@
     "note": null
    },
    {
+    "date": "2026-12-09",
+    "time": "18:00",
+    "title": "Afterwork evening at the Wolke",
+    "type": "other",
+    "ticket": "free",
+    "note": null
+   },
+   {
     "date": "2026-12-13",
     "time": "18:00",
     "title": "3rd Advent concert: Bernice Ehrlich",
@@ -1951,10 +1991,26 @@
     "note": null
    },
    {
+    "date": "2026-12-16",
+    "time": "18:00",
+    "title": "Afterwork evening at the Wolke",
+    "type": "other",
+    "ticket": "free",
+    "note": null
+   },
+   {
     "date": "2026-12-20",
     "time": "18:00",
     "title": "4th Advent concert: Torben Klein",
     "type": "concert",
+    "ticket": "free",
+    "note": null
+   },
+   {
+    "date": "2026-12-23",
+    "time": "18:00",
+    "title": "Afterwork evening at the Wolke",
+    "type": "other",
     "ticket": "free",
     "note": null
    }
@@ -1979,7 +2035,7 @@
    "foodie"
   ],
   "crowds": "Weekday early afternoons are relaxed; Fri/Sat evenings and Advent Sundays are packed.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Hafen-Weihnachtsmarkt",
@@ -2178,7 +2234,7 @@
    "accessible"
   ],
   "crowds": "Fri/Sat evenings and after-work very busy (Glühwein stands open to 23:00); late mornings quiet.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Düsseldorfer Weihnachtsmarkt",
@@ -2506,7 +2562,7 @@
    "foodie"
   ],
   "crowds": "Weekends sell out and car parks queue; weekday 15:00 opening is best; 22 Dec fireworks is the year's busiest night.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Bonner Weihnachtsmarkt",
@@ -2647,7 +2703,7 @@
    "crafts"
   ],
   "crowds": "Weekday early afternoons are easiest; Advent Saturdays are very crowded.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-09"
  },
  {
   "sizeEst": 0.4,
@@ -3556,8 +3612,8 @@
   "repBasis": "Old-town lanes below the Reichsburg with themed Advent weekends; living nativity at the castle 12-13 Dec.",
   "entry": "Market free; castle nativity €10, online only",
   "tip": "Castle nativity tickets went on sale 1 Nov. No castle parking; take shuttle bus 701.",
-  "confidence": "projected",
-  "source": "https://microsites.bahn.de/regional-de/regionen/rheinlandpfalz/ausflugstipps/events/weihnachtsmaerkte-uebersicht/weihnachtsmarkt_cochem",
+  "confidence": "confirmed",
+  "source": "https://cochem.de/weihnachtliches-cochem/",
   "closed": [],
   "closedNote": "",
   "stalls": null,
@@ -3599,6 +3655,22 @@
     "type": "nativity",
     "ticket": "book ahead",
     "note": "last show 17:30; no dogs in castle"
+   },
+   {
+    "date": "2026-12-18",
+    "time": "19:00",
+    "title": "LichterKlang: music and light art in St Martin church",
+    "type": "concert",
+    "ticket": "free",
+    "note": "Pfarrkirche St. Martin; donations for a hospice"
+   },
+   {
+    "date": "2026-12-19",
+    "time": "19:00",
+    "title": "LichterKlang: music and light art in St Martin church",
+    "type": "concert",
+    "ticket": "free",
+    "note": "Pfarrkirche St. Martin; donations for a hospice"
    }
   ],
   "highlights": "Compact market on Endertplatz and the cobbled lanes of the half-timbered old town below the Reichsburg, with the Moselle promenade lit up. The castle nativity weekend is the standout.",
@@ -3619,7 +3691,8 @@
    "medieval"
   ],
   "crowds": "Weekdays are quiet; the Burgweihnacht weekend (12-13 Dec) is the busiest.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-09",
+  "dateNote": "Dates confirmed on 9 Dec"
  },
  {
   "sizeEst": 0.45,
@@ -4529,7 +4602,7 @@
    "crafts"
   ],
   "crowds": "Sunday afternoon is busiest; Friday afternoon is easiest.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Noël au Château de Farnières",
@@ -4682,7 +4755,7 @@
    "museum"
   ],
   "crowds": "Cellars get tight on Sunday afternoon; Saturday late afternoon is easier.",
-  "verifiedOn": "2026-11-04",
+  "verifiedOn": "2026-12-09",
   "dateNote": "Dates confirmed in the 4 Nov check."
  },
  {
@@ -5038,7 +5111,7 @@
    "ferriswheel"
   ],
   "crowds": "Book ahead; earliest slot after 16:30 is calmest, 27-28 Dec busiest.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Nürnberger Christkindlesmarkt",
@@ -6095,7 +6168,7 @@
    "accessible"
   ],
   "crowds": "Arrive at 11:00; early-to-mid afternoon is the crush.",
-  "verifiedOn": "2026-12-02",
+  "verifiedOn": "2026-12-09",
   "dateNote": "Dates confirmed in the 4 Nov check."
  },
  {
@@ -9135,7 +9208,7 @@
    "kids"
   ],
   "crowds": "Admission is €18.50 (children 7-16 €3). Opening time on Sunday is calmest; Saturday afternoons and evenings are busiest.",
-  "verifiedOn": "2026-11-25"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Burgweihnacht auf Burg Satzvey",
@@ -9479,7 +9552,7 @@
    "kids"
   ],
   "crowds": "Busiest around the dusk boat arrival; come early afternoon.",
-  "verifiedOn": "2026-11-25"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Adventswochenende im LVR-Freilichtmuseum Kommern",
@@ -9866,7 +9939,7 @@
    "crafts"
   ],
   "crowds": "Saturday evening busiest; Sunday afternoon relaxed.",
-  "verifiedOn": "2026-11-18",
+  "verifiedOn": "2026-12-09",
   "dateNote": "Dates confirmed on 18 Nov"
  },
  {
@@ -9972,7 +10045,7 @@
    "mon": "closed",
    "tue": "closed",
    "wed": "closed",
-   "thu": "17:00-22:00",
+   "thu": "18:00-22:00",
    "fri": "15:00-22:00",
    "sat": "15:00-22:00",
    "sun": "12:00-20:00"
@@ -9980,7 +10053,7 @@
   "events": [
    {
     "date": "2026-12-10",
-    "time": "17:00",
+    "time": "18:00",
     "title": "Afterwork Christmas market with DJ",
     "type": "latenight",
     "ticket": "ticketed",
@@ -10014,7 +10087,7 @@
    "foodie"
   ],
   "crowds": "Saturday evening is fullest; Thursday afterwork and Sunday midday are quieter.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Weihnachtsmarkt auf Schloss Eulenbroich",
@@ -10213,8 +10286,8 @@
    "tue": "closed",
    "wed": "closed",
    "thu": "closed",
-   "fri": "11:00-20:00",
-   "sat": "11:00-20:00",
+   "fri": "11:00-21:00",
+   "sat": "11:00-21:00",
    "sun": "11:00-19:00"
   },
   "events": [
@@ -10253,7 +10326,7 @@
    "kids"
   ],
   "crowds": "Saturday afternoon busiest; Friday daytime quiet.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Weihnachtsmarkt Bergisch Gladbach",
@@ -10639,7 +10712,7 @@
    "medieval"
   ],
   "crowds": "Small rooms fill by mid-afternoon; arrive at 11:00.",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-09",
   "dateNote": "Dates confirmed in the 4 Nov check."
  },
  {
@@ -10749,7 +10822,7 @@
     "title": "WDR 2 Weihnachtswunder live concerts, Europaplatz",
     "type": "concert",
     "ticket": "free",
-    "note": "also 19:00; 24h glass-studio radio charity"
+    "note": "also 19:00; Druckluft, Nico Santos; 24h glass-studio radio charity"
    },
    {
     "date": "2026-12-13",
@@ -10757,7 +10830,7 @@
     "title": "WDR 2 Weihnachtswunder concerts",
     "type": "concert",
     "ticket": "free",
-    "note": "also 19:00"
+    "note": "also 19:00; Tiffany Aris, Chris de Sarandy"
    },
    {
     "date": "2026-12-14",
@@ -10765,7 +10838,7 @@
     "title": "WDR 2 Weihnachtswunder concerts",
     "type": "concert",
     "ticket": "free",
-    "note": "also 19:00"
+    "note": "also 19:00; T-Seven"
    },
    {
     "date": "2026-12-15",
@@ -10773,7 +10846,7 @@
     "title": "WDR 2 Weihnachtswunder concerts",
     "type": "concert",
     "ticket": "free",
-    "note": "also 19:00"
+    "note": "also 19:00; Michael Schulte, Kamrad"
    },
    {
     "date": "2026-12-16",
@@ -10781,7 +10854,7 @@
     "title": "WDR 2 Weihnachtswunder concerts",
     "type": "concert",
     "ticket": "free",
-    "note": "also 19:00"
+    "note": "also 20:00; Alle Farben, Leony"
    }
   ],
   "highlights": "Hut market along Hindenburgstraße (from the Hbf) with free synthetic skating/sliding rink, ice curling and Svens Elchbar; Weihnachtsdorf on Alter Markt (13 Nov-29 Dec, 12-22/23) has a big Glühwein pyramid. Free shuttle bus links Europaplatz and Alter Markt during WDR 2 week.",
@@ -10802,7 +10875,7 @@
    "kids"
   ],
   "crowds": "12-16 Dec (WDR 2 week) and Saturdays very busy; weekday mornings quiet.",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-09",
   "dateNote": "Dates confirmed in the 4 Nov check."
  },
  {
@@ -11116,7 +11189,7 @@
    "crafts"
   ],
   "crowds": "Saturday evenings busiest; Friday 17:00 opening or Sunday late afternoon quieter.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Romantischer Weihnachtsmarkt im Freilichtmuseum Dorenburg",
@@ -11318,7 +11391,7 @@
    "covered"
   ],
   "crowds": "Weekday afternoons are calm; Sundays draw pilgrims and coach groups.",
-  "verifiedOn": "2026-12-02"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Klever Weihnachtsmarkt",
@@ -11743,7 +11816,7 @@
    "kids"
   ],
   "crowds": "Friday afternoon is quietest; Saturday evening busiest.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Lichtermarkt im Landschaftspark Duisburg-Nord",
@@ -12746,7 +12819,7 @@
    "kids"
   ],
   "crowds": "Saturday evenings after dark busiest; Sunday late morning calmer.",
-  "verifiedOn": "2026-11-04"
+  "verifiedOn": "2026-12-09"
  },
  {
   "name": "Nostalgischer Weihnachtsmarkt Hattingen",

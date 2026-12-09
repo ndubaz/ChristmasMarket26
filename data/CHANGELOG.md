@@ -1,5 +1,17 @@
 # Data changelog
 
+## 2026-12-09: weekly refresh
+- Checked 47 markets (projected markets opening soonest first, then confirmed markets with events in the next 3 weeks). No cancellations found. No date changes.
+- Newly confirmed (official page, dates unchanged): Cochemer Weihnachtsmarkt, 27 Nov - 20 Dec (cochem.de).
+- Hours: Schloss Bensberg opens 18:00 on Thu 10 Dec (was 17:00); Burg Wissem Fri and Sat close 21:00 (was 20:00).
+- Events added: Cochem LichterKlang, music and light art in St Martin church, Fri 18 and Sat 19 Dec 19:00 (free); Köln Dom extra sing-alongs Sun 13 Dec 16:30 and Tue 15 Dec 19:30; Markt der Engel afterwork evenings Wed 9, 16 and 23 Dec from 18:00; Liège Father Christmas stroll Wed 23 Dec 13:00 and kids' party on the ice Sun 27 Dec 13:00.
+- Events updated: Mönchengladbach WDR 2 Weihnachtswunder line-up added (Nico Santos 12 Dec, Michael Schulte 15 Dec, Alle Farben 16 Dec and others); second act on 16 Dec is at 20:00.
+- Re-checked on official pages with no change: Valkenburg parades, Maastricht, Aachen, Thorn, Schloss Merode (fireworks 22 Dec 18:00), Bokrijk, Brüggen, Liège, Mönchengladbach, Schloss Dyck, Rurberg, Kevelaer, Leuven, Köln Dom, Markt der Engel, Nikolausdorf, Bensberg, Burg Wissem, Schloss Broich, Stavelot, Dinslaken, Bonn, Zons, Eupen, Durbuy, Namur, Herzogenrath (dates only).
+- nrw-tourism.com now lists only future dates for Broich (from 12 Dec) and Kevelaer (from 9 Dec); kept the earlier starts.
+- Could not verify (only aggregator listings, or site blocked/404/503): Vught (listings agree on 12-13 and 19-20 Dec), Heusden (11-12 Dec), Libramont (info-lux says 11-13 Dec; commune site 503), Hattem (11 Dec), Dokkum (11 Dec), Leeuwarden Blokhuispoort (12-13 Dec), Harmelen, Wezup, Arnhem, Alkmaar (no 2026 date found), Xanten (listings say 20 Nov - 20 Dec), Krefeld (403), Neuss, Lünen, Oldenburg, Monschau, Kempen, Satzvey, Neersen, Monheim, Remscheid, Wuppertal (pages 404), Düren (event page removed), Moers (404). Euskirchen's page now shows 13:00-23:00 for 9-31 Dec but still says the season ends 30 Dec; kept 12:00-22:00 to 30 Dec.
+- Not reached this week: Nieuwleusen, Hoorn, Havelte, Dorenburg, Bergisch Gladbach, Arnsberg, Roeselare.
+- 27 markets still have projected dates.
+
 ## 2026-12-02: weekly refresh
 - Checked 35 markets (projected markets opening soonest first, then confirmed markets with events in the next 3 weeks). No cancellations found. No date changes.
 - Newly confirmed (official pages, dates unchanged): Kerstmarkt Vesting Bourtange, 5-6, 12-13 and 19-20 Dec (bourtange.nl); Dickens Festijn Tiel, Sun 13 Dec 12:00-17:00 (Tiel municipal events calendar); Kerst & Kunst Ootmarsum, 12-13 Dec 12:00-18:00 (kerstenkunst.nl); Winter in de Vesting Elburg, 11-12 Dec (winterindevesting.nl); Winter Wonder Weken Kerstmarkt Leiden, 11-13 and 17-20 Dec (visitleiden.nl, which now lists daily hours).

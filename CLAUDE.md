@@ -1,3 +1,11 @@
+# Stall Crawl 26: RETIRED on 12 Dec 2026
+
+Stall Crawl moved into Rondom (`ndubaz/ToDoNL`) as the Markets section, which tracks Christmas markets and every other kind of market all year. The market data now lives in `ndubaz/ToDoNL` at `data/markets.json`, and Rondom's weekly and daily refreshes maintain it (`docs/MARKETS.md` there).
+
+This repository now builds only a "moved" page (`src/moved.html`) that hands saved markets to Rondom through `https://todonl.vercel.app/#mk-import-<id>--<id>`, plus a service worker that clears the old offline copy. Do not run the old weekly refresh, and do not edit `data/markets.json` here: it is frozen as of 9 Dec 2026. The old app source stays in `src/index.template.html` and in git history.
+
+---
+
 # Stall Crawl 26 (Christmas Markets 2026 tracker)
 
 Stall Crawl 26 is Nick's phone-first web app for Christmas markets within a 5-hour drive of Hoensbroek, NL (next to Heerlen). It covers 249 markets in NL, BE, DE (NRW in depth), LU and FR. Nick and his wife use it on their phones to pick weekend trips. Function comes first, and readability matters: the dark theme is kept at 7:1 contrast for body text.

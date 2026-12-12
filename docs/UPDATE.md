@@ -1,4 +1,7 @@
-# Weekly data refresh
+# Weekly data refresh (RETIRED)
+
+Stall Crawl was retired on 12 Dec 2026 and moved into Rondom (`ndubaz/ToDoNL`). If a scheduled run reaches this file: change nothing, commit nothing, and reply with one line: "Stall Crawl is retired; markets are refreshed in Rondom."
+
 
 Run this every week from November to early January. It keeps dates, events and cancellations current, then redeploys. Budget: about 15 web searches and 60 page fetches. Prefer fetching the `source` URL and the organizer's own site over searching.
 
